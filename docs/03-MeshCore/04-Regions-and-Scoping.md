@@ -59,27 +59,13 @@ Three more things worth knowing:
 
 *Why add regions now?* (1:35): what unscoped Chicago traffic does to Michigan's mesh as it grows.
 
-<video
-  controls
-  playsInline
-  preload="metadata"
-  title="Why add regions now?"
-  poster="/video/meshcore-regions/why-add-regions-now-poster.jpg"
-  src="/video/meshcore-regions/why-add-regions-now.mp4"
-  style={{width: '100%', aspectRatio: '16 / 9', background: '#000', borderRadius: '8px'}}
-></video>
+<video className="doc-video" controls playsInline preload="metadata" title="Why add regions now?" poster="/video/meshcore-regions/why-add-regions-now-poster.jpg" src="/video/meshcore-regions/why-add-regions-now.mp4">
+</video>
 
 *Backbone regions* (1:26): why the tall backbone repeaters matter most once scoping starts.
 
-<video
-  controls
-  playsInline
-  preload="metadata"
-  title="Backbone regions"
-  poster="/video/meshcore-regions/backbone-regions-poster.jpg"
-  src="/video/meshcore-regions/backbone-regions.mp4"
-  style={{width: '100%', aspectRatio: '16 / 9', background: '#000', borderRadius: '8px'}}
-></video>
+<video className="doc-video" controls playsInline preload="metadata" title="Backbone regions" poster="/video/meshcore-regions/backbone-regions-poster.jpg" src="/video/meshcore-regions/backbone-regions.mp4">
+</video>
 
 [Transcripts for both videos](https://github.com/thatSFguy/MeshBuilds/tree/main/guides/meshcore-regions#transcript--backbone-regions)
 
