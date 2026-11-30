@@ -313,6 +313,15 @@ function htmlBlock(node, ctx, indent) {
     return '';
   });
 
+  // Micron can't play video; link the file on the website instead.
+  html = html.replace(/<video\b[\s\S]*?<\/video>/gi, (tag) => {
+    const title = tag.match(/\btitle="([^"]*)"/)?.[1] ?? 'Video';
+    const src = tag.match(/\bsrc="([^"]*)"/)?.[1] ?? '';
+    const url = src.startsWith('/') ? `${config.url}${src}` : src;
+    out.push(lineAt(`\`*[Video: ${esc(title)}]\`* ${esc(url)}`, indent));
+    return '';
+  });
+
   if (html.trim()) throw new Error(`${ctx.segment.doc.source}: HTML this script can't convert: ${html.slice(0, 80)}`);
   return out;
 }
