@@ -55,6 +55,20 @@ Three more things worth knowing:
 
 **What other meshes learned.** Where some repeaters were tagged and others weren't, scoped messages got lost in the gaps, and several cities in Poland gave up on scoping for that reason. Some communities tag every repeater before anyone scopes, which is the plan here.
 
+**Watch it play out.** Two short narrated videos by Optics, used with permission, walk through both problems with real traffic numbers from Grand Rapids, Mason County and Chicago.
+
+*Why add regions now?* (1:35): what unscoped Chicago traffic does to Michigan's mesh as it grows.
+
+<video className="doc-video" controls playsInline preload="metadata" title="Why add regions now?" poster="/video/meshcore-regions/why-add-regions-now-poster.jpg" src="/video/meshcore-regions/why-add-regions-now.mp4">
+</video>
+
+*Backbone regions* (1:26): why the tall backbone repeaters matter most once scoping starts.
+
+<video className="doc-video" controls playsInline preload="metadata" title="Backbone regions" poster="/video/meshcore-regions/backbone-regions-poster.jpg" src="/video/meshcore-regions/backbone-regions.mp4">
+</video>
+
+[Transcripts for both videos](https://github.com/thatSFguy/MeshBuilds/tree/main/guides/meshcore-regions#transcript--backbone-regions)
+
 ## Why the Names Look Like This {#why-the-names}
 
 **Each step down the tree is a smaller area.** Once tagging is done, every Michigan repeater carries `midwest` and `mi`, but only repeaters around Detroit, Ann Arbor and Port Huron carry `mi-east`, only Upper Peninsula repeaters carry `mi-upper`, and only repeaters around Kalamazoo carry `azo`. So the smaller the region, the fewer repeaters pass the message on and the shorter it spreads:

@@ -46,3 +46,13 @@
   max-width: 360px;
   width: 100%;
 }
+
+/* Embedded videos in docs: full column width, 16:9. */
+.doc-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 8px;
+  margin-bottom: var(--ifm-paragraph-margin-bottom);
+}
