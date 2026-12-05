@@ -106,7 +106,7 @@ Supported boards, from the [OTAFIX README](https://github.com/oltaco/Adafruit_nR
 - Minewsemi MX25LE01
 - Nologo ProMicro NRF52840 (aka SuperMini NRF52840)
 - RAK 4631
-- RAK 3401
+- RAK 3401 (1-watt)
 - RAK WisMesh Tag
 - Seeed Studio SenseCAP Card Tracker T1000-E
 - Seeed SenseCAP Solar Node P1
@@ -135,7 +135,7 @@ With OTAFIX, a device in OTA update mode shows up in the DFU app under its own n
 | LilyGO T-Echo | `LGTE_DFU` |
 | Minewsemi MX25LE01 | `MX25_DFU` |
 | ProMicro NRF52840 | `PROM_DFU` |
-| RAK 3401 | `3401_DFU` |
+| RAK 3401 (1-watt) | `3401_DFU` |
 | RAK 4631 | `4631_DFU` |
 | RAK WisMesh Tag | `RTAG_DFU` |
 | Seeed SenseCAP Card Tracker T1000-E | `T1KE_DFU` |
