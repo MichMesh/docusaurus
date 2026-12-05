@@ -51,7 +51,7 @@ Open the DFU app and tap **Settings** in the top-right corner:
 ### 4. Upload the Firmware
 
 1. Select the firmware ZIP you downloaded.
-2. Select the device you want to update. If it isn't in the list, run `start ota` on it again. If it still isn't found, enable **Force Scanning** in the DFU app.
+2. Select the device you want to update. With OTAFIX installed, it shows up under its [update-mode name](#otafix-names), like `4631_DFU`. If it isn't in the list, run `start ota` on it again. If it still isn't found, enable **Force Scanning** in the DFU app.
 3. Tap **Upload**.
 4. Wait for the update to finish. It can take a few minutes, and the device reboots when it's done.
 
@@ -114,7 +114,34 @@ Supported boards, combining the MeshCore FAQ and the [OTAFIX README](https://git
 - Seeed Studio XIAO nRF52840 BLE
 - Seeed Studio XIAO nRF52840 BLE SENSE
 
+:::note XIAO nRF52840 BLE: check for the Sense bootloader
+Many XIAO nRF52840 BLE boards ship with the **Sense** version of the bootloader. If yours has it, install the **SENSE** variant of OTAFIX when you update the bootloader over USB (UF2). To check, double-press reset to mount the board as a USB drive and open `INFO_UF2.TXT`. If it shows `Board-ID: nRF52840-SeeedXiaoSense-v1`, use the SENSE variant.
+:::
+
 Check the [OTAFIX page](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX) for the latest list and install steps. The MeshCore blog has more on [the OTAFIX bootloader](https://blog.meshcore.io/2026/04/06/otafix-bootloader) and [nRF OTA updates](https://blog.meshcore.io/2026/04/02/nrf-ota-update).
+
+### Names in Update Mode {#otafix-names}
+
+With OTAFIX, a device in OTA update mode shows up in the DFU app under its own name instead of the generic `AdaDFU`:
+
+| Board | Name in the DFU app |
+| --- | --- |
+| Elecrow ThinkNode M1 | `TNM1_DFU` |
+| Elecrow ThinkNode M3 | `TNM3_DFU` |
+| Elecrow ThinkNode M6 | `TNM6_DFU` |
+| Heltec T096 | `T096_DFU` |
+| Heltec T1 | `T1_DFU` |
+| Heltec T114 | `T114_DFU` |
+| LilyGO T-Echo | `LGTE_DFU` |
+| Minewsemi MX25LE01 | `MX25_DFU` |
+| ProMicro NRF52840 | `PROM_DFU` |
+| RAK 3401 | `3401_DFU` |
+| RAK 4631 | `4631_DFU` |
+| RAK WisMesh Tag | `RTAG_DFU` |
+| Seeed SenseCAP Card Tracker T1000-E | `T1KE_DFU` |
+| Seeed SenseCAP Solar Node P1 | `SCAP_DFU` |
+| Seeed Wio Tracker L1 | `WTL1_DFU` |
+| Seeed XIAO nRF52840 BLE / BLE SENSE | `XIAO_DFU` |
 
 ---
 
