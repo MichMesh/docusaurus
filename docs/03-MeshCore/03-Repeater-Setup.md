@@ -25,7 +25,7 @@ These settings are recommendations, not rules. Each operator decides how to run 
 - **Connect over USB** with the Web Serial console at [config.meshcore.io](https://config.meshcore.io).
 
 :::note nRF52 boards only: Install OTAFIX
-Flash [OTAFIX](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX) before the repeater firmware as it falls back to DFU mode when an OTA update fails. See the [install instructions here](https://blog.meshcore.io/2026/04/06/otafix-bootloader).
+Flash [OTAFIX](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX) before the repeater firmware as it falls back to DFU mode when an OTA update fails. See the [install instructions here](https://blog.meshcore.io/2026/04/06/otafix-bootloader). To update a repeater over the air later, follow the [OTA Updating guide](./05-OTA-Updates.md).
 :::
 
 :::warning CLI Syntax
