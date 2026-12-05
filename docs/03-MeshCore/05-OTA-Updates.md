@@ -68,6 +68,8 @@ Installing OTAFIX is a one-time job done over USB.
 
 Once OTAFIX is on, a device with no working firmware waits in OTA update mode instead of showing up as a USB drive. To get the USB drive back, double-press reset.
 
+**Try your first OTA update within reach.** Before the device goes up a mast or onto a roof, do one OTA update while you can still get to it. If something goes wrong, you can plug it in and fix it over USB instead of climbing back up.
+
 :::note XIAO nRF52840 BLE: check for the Sense bootloader
 Many XIAO nRF52840 BLE boards ship with the **Sense** version of the bootloader. If yours has it, install the **SENSE** variant of OTAFIX when you update the bootloader over USB (UF2). To check, double-press reset to mount the board as a USB drive and open `INFO_UF2.TXT`. If it shows `Board-ID: nRF52840-SeeedXiaoSense-v1`, use the SENSE variant.
 :::
