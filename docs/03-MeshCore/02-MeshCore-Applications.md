@@ -50,7 +50,9 @@ As of August 2026, the following 'zones' have been onboarded and have activity:
 [MeshCore Analyzer](https://analyzer.letsmesh.net/map?lat=43.35599&long=-84.7746&zoom=7) is a real-time packet and reliability analysis tool for the MeshCore network aimed at helping repeater owners (MeshCore network operators) improve the reliability, monitor for abuse or bugs, ensure uptime, and optimize the mesh network for everyone's benefit. Packet data is collected by observers (MQTT-connected nodes) and ingested into the service for realtime analysis, enabling the website to "hear" and visualize the network from many perspectives.
 
 ### MeshMapper Analyzer
-MeshMapper also runs its own packet analyzer: [MeshMapper Analyzer](https://analyzer.meshmapper.net).
+[MeshMapper Analyzer](https://analyzer.meshmapper.net) is MeshMapper's live packet analyzer, built on the open-source [Beacon](https://github.com/MeshCore-Beacon/beacon-docs). It decodes the packets observers hear and shows the network as it happens: packets, channels, nodes, observers, routes and stats, on a map and in lists.
+
+It's nice to use on your phone with **BEACON Mobile**, Beacon's free app for [iPhone and iPad](https://apps.apple.com/us/app/beacon-mobile/id6818921013) and [Android](https://play.google.com/store/apps/details?id=meshcorebeacon.app). On first launch, tap **Add server** and enter `analyzer.meshmapper.net`.
 
 ### CoreScope
 [CoreScope](https://github.com/Kpa-clawbot/CoreScope/) is a self-hosted, open-source MeshCore packet analyzer. Collects MeshCore packets via MQTT, decodes them in real time, and presents a full web UI with live packet feed, interactive maps, channel chat, packet tracing, and per-node analytics. Perfect for those with a homelab server, or even a spare Raspberry Pi sitting around and want to put it to work.
