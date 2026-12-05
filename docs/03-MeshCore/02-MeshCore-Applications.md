@@ -25,6 +25,9 @@ It can join a mesh by scanning a settings QR code. See [Quick Setup by QR](./01-
 ### MeshCore Open
 [MeshCore Open](https://meshcoreopen.org/) is an unofficial, MIT-licensed Flutter app for MeshCore — the open LoRa mesh radio protocol. Pairs to your node over BLE, USB, or TCP from Android, iOS, Linux, macOS, Windows, or web. No internet, no cell service, no accounts. Available on iOS devices via [MeshCore Open TestFlight](https://meshcoreopen.org/install/ios/), and Android [Google Play](https://play.google.com/store/apps/details?id=com.meshcore.meshcore_open).
 
+### CairnOS
+CairnOS is a MeshCore client for iPhone, available on the [App Store](https://apps.apple.com/us/app/cairnos/id6819076554).
+
 ## Coverage Maps {#coverage-maps}
 
 ### MeshMapper
