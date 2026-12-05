@@ -57,5 +57,5 @@ MeshMapper also runs its own packet analyzer: [MeshMapper Analyzer](https://anal
 
 Michigan has several CoreScope instances. They're all linked, sharing packet data with each other, so each one shows traffic heard across all of them:
 
-- [West Michigan Mesh Map](https://www.westmichmesh.org/map)
+- [West Michigan Mesh CoreScope](https://www.westmichmesh.org/map)
 - [Detroit CoreScope](https://corescope.timmins.net)
