@@ -94,7 +94,7 @@ You should see `OK`. The device now starts a Wi-Fi hotspot named **MeshCore OTA*
 
 The [OTAFIX bootloader](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX) makes OTA updates on nRF52 devices more fault tolerant. If the device finds its firmware is invalid after an update, it falls back to OTA update mode so you can flash it again over the air. The MeshCore FAQ strongly recommends it.
 
-Supported boards, combining the MeshCore FAQ and the [OTAFIX README](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX#boards-supported) (OTAFIX 2.3):
+Supported boards, from the [OTAFIX README](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX#boards-supported) (OTAFIX 2.3):
 
 - Elecrow ThinkNode M1
 - Elecrow ThinkNode M3
@@ -105,11 +105,11 @@ Supported boards, combining the MeshCore FAQ and the [OTAFIX README](https://git
 - LilyGO T-Echo
 - Minewsemi MX25LE01
 - Nologo ProMicro NRF52840 (aka SuperMini NRF52840)
-- RAK 3401
 - RAK 4631
+- RAK 3401
 - RAK WisMesh Tag
 - Seeed Studio SenseCAP Card Tracker T1000-E
-- Seeed Studio SenseCAP Solar Node P1
+- Seeed SenseCAP Solar Node P1
 - Seeed Studio Wio Tracker L1
 - Seeed Studio XIAO nRF52840 BLE
 - Seeed Studio XIAO nRF52840 BLE SENSE
