@@ -28,7 +28,7 @@ The steps are the same on Android and iOS.
 
 ### 1. Get the DFU App and the Firmware
 
-- Install **nRF Device Firmware Update** from the Google Play or iOS App Store. Search for `nrf dfu`.
+- Install Nordic's **nRF Device Firmware Update** app: [Google Play](https://play.google.com/store/apps/details?id=no.nordicsemi.android.dfu) or [App Store](https://apps.apple.com/us/app/nrf-device-firmware-update/id1624454660). You can also search for `nrf dfu`.
 - On the [MeshCore web flasher](https://flasher.meshcore.io/), download the **ZIP** version of the firmware for your device.
 
 ### 2. Put the Device in OTA Mode
