@@ -78,7 +78,7 @@ Three more things worth knowing:
 | `midwest` | Every Michigan repeater, and neighbors' repeaters that carry it | Across state lines |
 | `mi` | Every Michigan repeater | The whole state |
 | A subregion: `mi-west`, `mi-central`, `mi-east`, `mi-north`, `mi-upper` | Repeaters in that part of the state | That part of Michigan |
-| A local region, like `grr` (Grand Rapids) or `azo` (Kalamazoo) | Repeaters serving that area | That metro area |
+| A local region, like `grr` (Grand Rapids), `azo` (Kalamazoo) or `det` (Detroit) | Repeaters serving that area | That metro area |
 
 When scoping starts, the idea is to pick the smallest region that still reaches the people you're talking to.
 
@@ -293,7 +293,7 @@ midwest
 │   │   ├── thumb      (not settled)
 │   │   └── midstate   (not settled)
 │   ├── mi-east
-│   │   └── det        Detroit (example only)
+│   │   └── det        Detroit
 │   ├── mi-north       Northern Lower Peninsula
 │   │   └── tvc        Traverse City (example only)
 │   └── mi-upper       Upper Peninsula
@@ -303,7 +303,7 @@ midwest
 └── in                 Indiana (example only)
 ```
 
-**Carry only your own regions, not the whole tree.** `grr` and `azo` are the local regions RFC-001 defines so far. `thumb` and `midstate` are named but not settled, and entries marked *example only* show where other local regions and neighboring states would slot in; don't carry them. If your area uses or wants a local region, agree on it with operators nearby and propose it through the [RFC](https://github.com/MichMesh/MC-Regional-Infrastructure-Planning).
+**Carry only your own regions, not the whole tree.** `grr`, `azo` and `det` are the local regions settled so far. `thumb` and `midstate` are named but not settled, and entries marked *example only* show where other local regions and neighboring states would slot in; don't carry them. If your area uses or wants a local region, agree on it with operators nearby and propose it through the [RFC](https://github.com/MichMesh/MC-Regional-Infrastructure-Planning).
 
 **Naming rules.** Short, lowercase letters, digits and hyphens, with no `#`. Spelling must match exactly on every repeater, because a different spelling is a different region.
 

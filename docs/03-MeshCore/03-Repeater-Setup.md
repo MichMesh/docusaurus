@@ -237,7 +237,7 @@ midwest
     │   ├── thumb
     │   └── midstate
     ├── mi-east
-    │   └── det        Detroit (example)
+    │   └── det        Detroit
     ├── mi-north       Northern Lower Peninsula
     │   └── tvc        Traverse City (example)
     └── mi-upper       Upper Peninsula
@@ -267,7 +267,7 @@ Examples:
 | Grand Rapids | `region def midwest mi mi-west grr` |
 | Kalamazoo | `region def midwest mi mi-west azo` |
 | Lansing | `region def midwest mi mi-central` |
-| Detroit | `region def midwest mi mi-east` |
+| Detroit | `region def midwest mi mi-east det` |
 | Traverse City | `region def midwest mi mi-north` |
 | Marquette | `region def midwest mi mi-upper` |
 
