@@ -62,6 +62,7 @@ Michigan has several CoreScope instances. They're all linked, sharing packet dat
 
 - [West Michigan Mesh CoreScope](https://www.westmichmesh.org/map)
 - [Detroit CoreScope](https://corescope.timmins.net)
+- [Thumb Mesh CoreScope](https://cs.tarratt.net)
 
 ## Custom Firmware {#custom-firmware}
 
