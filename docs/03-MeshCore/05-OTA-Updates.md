@@ -148,7 +148,8 @@ Installing OTAFIX is a one-time job done over USB.
 1. From the [OTAFIX releases](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/releases), download the UF2 file for your board. It's the one whose name starts with `update-`.
 2. Plug the device into your computer and double-press its reset button, within half a second. It shows up as a USB drive.
 3. Copy the UF2 file onto that drive to install it.
-4. **Companion devices only:** if the device runs MeshCore companion firmware, erase it afterwards with the [MeshCore web flasher](https://flasher.meshcore.io/), which picks the right erase file for your board, then flash the companion firmware again. Other erase files miss part of the device's storage.
+4. **Check that it worked:** double-press reset again to bring back the USB drive, and open `INFO_UF2.TXT` on it. The first line shows the bootloader version, and it should include `OTAFIX`, for example `UF2 Bootloader 0.9.2-OTAFIX2.3-BP1.4`. If it doesn't, the old bootloader is still installed: try again with the UF2 file for your exact board. Press reset once to leave USB mode.
+5. **Companion devices only:** if the device runs MeshCore companion firmware, erase it afterwards with the [MeshCore web flasher](https://flasher.meshcore.io/), which picks the right erase file for your board, then flash the companion firmware again. Other erase files miss part of the device's storage.
 
 Once OTAFIX is on, a device with no working firmware waits in OTA update mode instead of showing up as a USB drive. To get the USB drive back, double-press reset.
 
