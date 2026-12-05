@@ -8,7 +8,7 @@ sidebar_label: Applications
 - **[Network Analysis](#network-analysis)**: watch and troubleshoot traffic on the mesh.
 
 :::note
-The descriptions under Coverage Maps and Network Analysis are taken from each project's own website.
+The project descriptions under Coverage Maps and Network Analysis are taken from each project's own website.
 :::
 
 ## MeshCore Client Apps {#client-apps}
@@ -46,5 +46,12 @@ As of August 2026, the following 'zones' have been onboarded and have activity:
 ### MeshCore Analyzer
 [MeshCore Analyzer](https://analyzer.letsmesh.net/map?lat=43.35599&long=-84.7746&zoom=7) is a real-time packet and reliability analysis tool for the MeshCore network aimed at helping repeater owners (MeshCore network operators) improve the reliability, monitor for abuse or bugs, ensure uptime, and optimize the mesh network for everyone's benefit. Packet data is collected by observers (MQTT-connected nodes) and ingested into the service for realtime analysis, enabling the website to "hear" and visualize the network from many perspectives.
 
+### MeshMapper Analyzer
+MeshMapper also runs its own packet analyzer: [MeshMapper Analyzer](https://analyzer.meshmapper.net).
+
 ### CoreScope
 [CoreScope](https://github.com/Kpa-clawbot/CoreScope/) is a self-hosted, open-source MeshCore packet analyzer. Collects MeshCore packets via MQTT, decodes them in real time, and presents a full web UI with live packet feed, interactive maps, channel chat, packet tracing, and per-node analytics. Perfect for those with a homelab server, or even a spare Raspberry Pi sitting around and want to put it to work.
+
+Michigan has several CoreScope instances. They're all linked, sharing packet data with each other, so each one shows traffic heard across all of them:
+
+- [West Michigan Mesh Map](https://www.westmichmesh.org/map)
