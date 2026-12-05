@@ -52,7 +52,7 @@ As of August 2026, the following 'zones' have been onboarded and have activity:
 ### MeshMapper Analyzer
 [MeshMapper Analyzer](https://analyzer.meshmapper.net) is MeshMapper's live packet analyzer, built on the open-source [Beacon](https://github.com/MeshCore-Beacon/beacon-docs). It decodes the packets observers hear and shows the network as it happens: packets, channels, nodes, observers, routes and stats, on a map and in lists.
 
-It's nice to use on your phone with **BEACON Mobile**, Beacon's free app for [iPhone and iPad](https://apps.apple.com/us/app/beacon-mobile/id6818921013) and [Android](https://play.google.com/store/apps/details?id=meshcorebeacon.app). On first launch, tap **Add server** and enter `analyzer.meshmapper.net`.
+It's nice to use on your phone with **BEACON Mobile**, Beacon's free app for [iPhone and iPad](https://apps.apple.com/us/app/beacon-mobile/id6818921013) and [Android](https://play.google.com/store/apps/details?id=meshcorebeacon.app). On first launch, tap **Add server** and enter `https://analyzer.meshmapper.net`.
 
 ### CoreScope
 [CoreScope](https://github.com/Kpa-clawbot/CoreScope/) is a self-hosted, open-source MeshCore packet analyzer. Collects MeshCore packets via MQTT, decodes them in real time, and presents a full web UI with live packet feed, interactive maps, channel chat, packet tracing, and per-node analytics. Perfect for those with a homelab server, or even a spare Raspberry Pi sitting around and want to put it to work.
