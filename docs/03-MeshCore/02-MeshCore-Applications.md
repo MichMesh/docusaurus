@@ -1,29 +1,17 @@
 ---
 sidebar_label: Applications
 ---
-# Applications To Make Your MeshCore More
-- *Note: descriptions of these projects were taken from the respective project websites*
-## MeshMapper
-[MeshMapper](https://meshmapper.net) MeshMapper visualizes real-world MeshCore coverage using data collected by local mesh operators. Gathered data from Observers both static and via "wardriving", the project is great for visualizing node coverage if your area has been onboarded.
+# Apps and Tools for MeshCore
 
-As of August 2026, the following 'zones' have been onboarded and have activity:
-- [Detroit / DET](https://det.meshmapper.net) - Covers the greater Detroit metro area.
-- [Flint / FNT](https://fnt.meshmapper.net) - Covers Genesee County and parts of Lapeer.
-- [Gladwin / GDW](https://gdw.meshmapper.net) - Covers Midland, parts of Mount Pleasant and Houghton Lake, plus Traverse City and, for now, the Upper Peninsula.
-- [Kalamazoo / AZO](https://azo.meshmapper.net) - Covers the Kalamazoo area in southwest Michigan.
-- [Kent County / Grand Rapids](https://grr.meshmapper.net) - Covers the Grand Rapids Metro area including a few parts of Ottawa county.
-- [Midland/Bay City/Saginaw / MBS](https://mbs.meshmapper.net/index.php?lat=43.675&lon=-83.526&zoom=10.35) - Covers parts of Mid Michigan and the Thumb.
+- **[Client Apps](#client-apps)**: apps for talking on the mesh from your phone or computer.
+- **[Coverage Maps](#coverage-maps)**: see where the mesh reaches.
+- **[Network Analysis](#network-analysis)**: watch and troubleshoot traffic on the mesh.
 
-## MeshCore Analyzer
-[MeshCore Analyzer](https://analyzer.letsmesh.net/map?lat=43.35599&long=-84.7746&zoom=7) is a real-time packet and reliability analysis tool for the MeshCore network aimed at helping repeater owners (MeshCore network operators) improve the reliability, monitor for abuse or bugs, ensure uptime, and optimize the mesh network for everyone's benefit. Packet data is collected by observers (MQTT-connected nodes) and ingested into the service for realtime analysis, enabling the website to "hear" and visualize the network from many perspectives.
+:::note
+The descriptions under Coverage Maps and Network Analysis are taken from each project's own website.
+:::
 
-## MapMe
-[MapMe](https://mapme.sh) is another Mesh-mapping software that visualizes where your MeshCore network actually works. Connect your device via Bluetooth, enable mapping, and as you move around it automatically logs which hexes have coverage based on packets you receive.
-
-## CoreScope
-[CoreScope](https://github.com/Kpa-clawbot/CoreScope/) is a Self-hosted, open-source MeshCore packet analyzer. Collects MeshCore packets via MQTT, decodes them in real time, and presents a full web UI with live packet feed, interactive maps, channel chat, packet tracing, and per-node analytics. Perfect for those with a homelab server, or even a spare RPI sitting around and want to put it to work.
-
-## MeshCore Client Apps
+## MeshCore Client Apps {#client-apps}
 You can find all of the links to the official apps on the [MeshCore](https://meshcore.io) website.
 
 ### MeshCore Hardened {#meshcore-hardened}
@@ -35,4 +23,28 @@ It can join a mesh by scanning a settings QR code. See [Quick Setup by QR](./01-
 [MeshCore One](https://meshcoreone.com) is a third-party client for iPhone, iPad, and Apple Silicon Macs. It is not the official app, and it is open source under the GPLv3. Alongside the usual messages, channels, and QR contact sharing, it leans into diagnostics: trace path, line of sight analysis, RX logging, and remote management of repeaters and room servers. Free on the [App Store](https://apps.apple.com/us/app/meshcore-one/id6757419477), needs iOS 18 or later; source and sideload builds are on [GitHub](https://github.com/Avi0n/MeshCoreOne).
 
 ### MeshCore Open
-[MeshCore Open](https://meshcoreopen.org/) is an unofficial, MIT-licensed Flutter app for MeshCore — the open LoRa mesh radio protocol. Pairs to your node over BLE, USB, or TCP from Android, iOS, Linux, macOS, Windows, or web. No internet, no cell service, no accounts. Available of iOS devices via [MeshCore Open TestFligh](https://meshcoreopen.org/install/ios/), and Android [Google Play](https://play.google.com/store/apps/details?id=com.meshcore.meshcore_open).
+[MeshCore Open](https://meshcoreopen.org/) is an unofficial, MIT-licensed Flutter app for MeshCore — the open LoRa mesh radio protocol. Pairs to your node over BLE, USB, or TCP from Android, iOS, Linux, macOS, Windows, or web. No internet, no cell service, no accounts. Available on iOS devices via [MeshCore Open TestFlight](https://meshcoreopen.org/install/ios/), and Android [Google Play](https://play.google.com/store/apps/details?id=com.meshcore.meshcore_open).
+
+## Coverage Maps {#coverage-maps}
+
+### MeshMapper
+[MeshMapper](https://meshmapper.net) visualizes real-world MeshCore coverage using data collected by local mesh operators. Its data comes from observers, both fixed ones and ones out "wardriving", which makes it great for seeing node coverage if your area has been onboarded.
+
+As of August 2026, the following 'zones' have been onboarded and have activity:
+- [Detroit / DET](https://det.meshmapper.net) - Covers the greater Detroit metro area.
+- [Flint / FNT](https://fnt.meshmapper.net) - Covers Genesee County and parts of Lapeer.
+- [Gladwin / GDW](https://gdw.meshmapper.net) - Covers Midland, parts of Mount Pleasant and Houghton Lake, plus Traverse City and, for now, the Upper Peninsula.
+- [Kalamazoo / AZO](https://azo.meshmapper.net) - Covers the Kalamazoo area in southwest Michigan.
+- [Kent County / Grand Rapids](https://grr.meshmapper.net) - Covers the Grand Rapids Metro area including a few parts of Ottawa county.
+- [Midland/Bay City/Saginaw / MBS](https://mbs.meshmapper.net/index.php?lat=43.675&lon=-83.526&zoom=10.35) - Covers parts of Mid Michigan and the Thumb.
+
+### MapMe
+[MapMe](https://mapme.sh) is another mesh-mapping tool that visualizes where your MeshCore network actually works. Connect your device via Bluetooth, enable mapping, and as you move around it automatically logs which hexes have coverage based on packets you receive.
+
+## Network Analysis {#network-analysis}
+
+### MeshCore Analyzer
+[MeshCore Analyzer](https://analyzer.letsmesh.net/map?lat=43.35599&long=-84.7746&zoom=7) is a real-time packet and reliability analysis tool for the MeshCore network aimed at helping repeater owners (MeshCore network operators) improve the reliability, monitor for abuse or bugs, ensure uptime, and optimize the mesh network for everyone's benefit. Packet data is collected by observers (MQTT-connected nodes) and ingested into the service for realtime analysis, enabling the website to "hear" and visualize the network from many perspectives.
+
+### CoreScope
+[CoreScope](https://github.com/Kpa-clawbot/CoreScope/) is a self-hosted, open-source MeshCore packet analyzer. Collects MeshCore packets via MQTT, decodes them in real time, and presents a full web UI with live packet feed, interactive maps, channel chat, packet tracing, and per-node analytics. Perfect for those with a homelab server, or even a spare Raspberry Pi sitting around and want to put it to work.
