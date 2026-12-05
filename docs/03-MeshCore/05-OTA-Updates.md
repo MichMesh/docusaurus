@@ -10,9 +10,17 @@ MeshCore repeaters, room servers and companions can be updated **over the air (O
 
 These steps follow the official [MeshCore FAQ](https://docs.meshcore.io/faq/#7-other-questions). If anything here disagrees with it, the FAQ wins.
 
+- **[Before You Start](#before-you-start)**: what you need first.
+- **[nRF52 Devices (Bluetooth)](#nrf52)**: update with the nRF DFU phone app.
+- **[Update from a Computer](#nrf52-computer)**: update an nRF52 device from a desktop, including out of phone range.
+- **[ESP32 Devices (Wi-Fi)](#esp32)**: update through the device's Wi-Fi hotspot.
+- **[Install OTAFIX](#otafix-install)**: the nRF52 bootloader that makes failed updates recoverable.
+- **[Names in Update Mode](#otafix-names)**: what each board is called in the DFU app.
+- **[Troubleshooting](#troubleshooting)**: when an update won't start or doesn't finish.
+
 ---
 
-## Before You Start
+## Before You Start {#before-you-start}
 
 - **Be close to the device.** `start ota` can be sent from anywhere you can log in to the repeater, but the update itself travels over Bluetooth or Wi-Fi, so your phone or computer has to be within range of the device. For a repeater out of phone range, an nRF52 device can be [updated from a computer](#nrf52-computer) with a directional antenna.
 - **You need admin access** to the repeater or room server. You'll log in to it from the MeshCore app with its admin password.
@@ -182,7 +190,7 @@ With OTAFIX, a device whose bootloader is waiting for an update, for example aft
 
 ---
 
-## Troubleshooting
+## Troubleshooting {#troubleshooting}
 
 - **Device not showing up in the DFU app?** Run `start ota` again, then enable **Force Scanning**.
 - **Update interrupted?** On an nRF52 device with OTAFIX, the device falls back to OTA mode, so run the DFU upload again. Without OTAFIX, or on ESP32, you may need to reflash it over USB with the [web flasher](https://flasher.meshcore.io/).
