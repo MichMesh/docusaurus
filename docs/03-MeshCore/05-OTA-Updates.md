@@ -14,7 +14,7 @@ These steps follow the official [MeshCore FAQ](https://docs.meshcore.io/faq/#7-o
 
 ## Before You Start
 
-- **Be close to the device.** `start ota` can be sent from anywhere you can log in to the repeater, but the update itself travels over Bluetooth or Wi-Fi, so your phone or computer has to be within range of the device.
+- **Be close to the device.** `start ota` can be sent from anywhere you can log in to the repeater, but the update itself travels over Bluetooth or Wi-Fi, so your phone or computer has to be within range of the device. For a repeater out of phone range, an nRF52 device can be [updated from a computer](#nrf52-computer) with a directional antenna.
 - **You need admin access** to the repeater or room server. You'll log in to it from the MeshCore app with its admin password.
 - **Companions need firmware v1.15 or later** to be updated over the air.
 - **nRF52 devices: install the OTAFIX bootloader first.** If an OTA update fails, OTAFIX falls back to update mode so you can try again instead of recovering over USB. See [Protect Against Failed Updates](#otafix) below.
@@ -51,7 +51,7 @@ Open the DFU app and tap **Settings** in the top-right corner:
 ### 4. Upload the Firmware
 
 1. Select the firmware ZIP you downloaded.
-2. Select the device you want to update. With OTAFIX installed, it shows up under its [update-mode name](#otafix-names), like `4631_DFU`. If it isn't in the list, run `start ota` on it again. If it still isn't found, enable **Force Scanning** in the DFU app.
+2. Select the device you want to update. After `start ota`, it usually shows up as the board name plus `_OTA`, like `RAK4631_OTA` or `ProMicro_OTA`. A device already waiting in OTAFIX's update mode, such as after a failed update, shows its [update-mode name](#otafix-names) instead, like `4631_DFU`. If it isn't in the list, run `start ota` on it again. If it still isn't found, enable **Force Scanning** in the DFU app.
 3. Tap **Upload**.
 4. Wait for the update to finish. It can take a few minutes, and the device reboots when it's done.
 
@@ -59,6 +59,31 @@ Open the DFU app and tap **Settings** in the top-right corner:
 
 - Toggle Bluetooth off and on on your phone. If that doesn't help, reboot your phone.
 - Keep failing at the **Enabling Bootloader** step? Forget the device in your phone's Bluetooth settings and pair it again through the DFU app.
+
+### Update from a Computer {#nrf52-computer}
+
+Instead of the phone app, you can send the update from a Windows, macOS or Linux computer with [nrf_dfu_py](https://github.com/recrof/nrf_dfu_py), a desktop version of Nordic's DFU tool. It's handy when the device is out of your phone's Bluetooth range. For example, you can reach a repeater up on a tower from the ground by giving the computer a USB Bluetooth adapter with an external antenna connector and a directional antenna such as a yagi, aimed at the repeater.
+
+You still put the device in OTA mode with `start ota` from the MeshCore app, which works over the mesh from anywhere. Only the upload needs the Bluetooth link.
+
+**Install.** Download the ready-made app for your computer from the [nrf_dfu_py releases](https://github.com/recrof/nrf_dfu_py/releases). On Linux, make it executable first, e.g. `chmod +x NordicDFU-Linux-x64`. Or, with Python 3.9 or later, download the repository and run `pip install bleak`.
+
+**Update with the app:**
+
+1. Click **Browse ZIP** and select the firmware ZIP from the [web flasher](https://flasher.meshcore.io/).
+2. Leave **Force Scan** on and **High MTU** off. **PRN** defaults to `8`.
+3. Run `start ota` on the device, then click **Scan Devices**. Devices are listed strongest signal first.
+4. Select your device and click **Start Update**. Progress shows in the **Log** window.
+
+**Or from the command line,** which can keep scanning until the device appears:
+
+```bash path=null start=null
+python dfu_cli.py --wait --scan <firmware.zip> <device_name>
+```
+
+`<device_name>` is the name the device shows in update mode, like `RAK4631_OTA`. You can list more than one name, or a Bluetooth address, and it updates the first one it finds.
+
+**If it fails:** on a long or weak link, lower the packet setting with `--prn 4` or even `--prn 1`, which is slower but more reliable. A `Timeout waiting for response to Op Code 0x1` error means the device needs more time to start: add `--delay 0.6` or higher. Leave High MTU off, and on Linux make sure your user is in the `bluetooth` group.
 
 ### Seeed Studio Wio Tracker L1 Pro
 
@@ -122,7 +147,7 @@ Check the [OTAFIX page](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAF
 
 ### Names in Update Mode {#otafix-names}
 
-With OTAFIX, a device in OTA update mode shows up in the DFU app under its own name instead of the generic `AdaDFU`:
+With OTAFIX, a device whose bootloader is waiting for an update, for example after a failed one, shows up under its own name instead of the generic `AdaDFU`:
 
 | Board | Name in the DFU app |
 | --- | --- |
