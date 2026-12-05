@@ -17,7 +17,7 @@ These steps follow the official [MeshCore FAQ](https://docs.meshcore.io/faq/#7-o
 - **Be close to the device.** `start ota` can be sent from anywhere you can log in to the repeater, but the update itself travels over Bluetooth or Wi-Fi, so your phone or computer has to be within range of the device. For a repeater out of phone range, an nRF52 device can be [updated from a computer](#nrf52-computer) with a directional antenna.
 - **You need admin access** to the repeater or room server. You'll log in to it from the MeshCore app with its admin password.
 - **Companions need firmware v1.15 or later** to be updated over the air.
-- **nRF52 devices: install the OTAFIX bootloader first.** If an OTA update fails, OTAFIX falls back to update mode so you can try again instead of recovering over USB. See [Protect Against Failed Updates](#otafix) below.
+- **nRF52 devices: install the OTAFIX bootloader first.** If an OTA update fails, OTAFIX falls back to update mode so you can try again instead of recovering over USB. [Install OTAFIX](#otafix-install) shows how.
 - Plug your phone in or make sure it has plenty of battery, and keep it **awake** during the update: updates can take a few minutes.
 
 ---
@@ -139,11 +139,22 @@ Supported boards, from the [OTAFIX README](https://github.com/oltaco/Adafruit_nR
 - Seeed Studio XIAO nRF52840 BLE
 - Seeed Studio XIAO nRF52840 BLE SENSE
 
+Check the [OTAFIX page](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX) for the latest list. The MeshCore blog has more on [the OTAFIX bootloader](https://blog.meshcore.io/2026/04/06/otafix-bootloader) and [nRF OTA updates](https://blog.meshcore.io/2026/04/02/nrf-ota-update).
+
+### Install OTAFIX {#otafix-install}
+
+Installing OTAFIX is a one-time job done over USB.
+
+1. From the [OTAFIX releases](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX/releases), download the UF2 file for your board. It's the one whose name starts with `update-`.
+2. Plug the device into your computer and double-press its reset button, within half a second. It shows up as a USB drive.
+3. Copy the UF2 file onto that drive to install it.
+4. **Companion devices only:** if the device runs MeshCore companion firmware, erase it afterwards with the [MeshCore web flasher](https://flasher.meshcore.io/), which picks the right erase file for your board, then flash the companion firmware again. Other erase files miss part of the device's storage.
+
+Once OTAFIX is on, a device with no working firmware waits in OTA update mode instead of showing up as a USB drive. To get the USB drive back, double-press reset.
+
 :::note XIAO nRF52840 BLE: check for the Sense bootloader
 Many XIAO nRF52840 BLE boards ship with the **Sense** version of the bootloader. If yours has it, install the **SENSE** variant of OTAFIX when you update the bootloader over USB (UF2). To check, double-press reset to mount the board as a USB drive and open `INFO_UF2.TXT`. If it shows `Board-ID: nRF52840-SeeedXiaoSense-v1`, use the SENSE variant.
 :::
-
-Check the [OTAFIX page](https://github.com/oltaco/Adafruit_nRF52_Bootloader_OTAFIX) for the latest list and install steps. The MeshCore blog has more on [the OTAFIX bootloader](https://blog.meshcore.io/2026/04/06/otafix-bootloader) and [nRF OTA updates](https://blog.meshcore.io/2026/04/02/nrf-ota-update).
 
 ### Names in Update Mode {#otafix-names}
 
