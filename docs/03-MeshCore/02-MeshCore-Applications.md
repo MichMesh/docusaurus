@@ -82,6 +82,3 @@ These aren't official MeshCore releases, and the MeshCore developers don't suppo
 
 ### meshcomod
 [meshcomod](https://github.com/ALLFATHER-BV/meshcomod) is companion firmware for Heltec and Seeed boards with an OLED screen, an e-ink screen or none. One build serves USB, Bluetooth and Wi-Fi (TCP) at the same time, so you can use the phone app, the web client and something like Home Assistant together. It's from the same developers as wadamesh, which was split out of it.
-
-### Meck
-[Meck](https://github.com/pelgraine/Meck) is companion firmware for the LilyGo T-Deck Pro and T-Deck Max, with Bluetooth and Wi-Fi companion support and an on-device interface for the keyboard and screen.
