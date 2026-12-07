@@ -290,6 +290,7 @@ midwest
 │   │   ├── mkg        Muskegon (example only)
 │   │   └── azo        Kalamazoo
 │   ├── mi-central
+│   │   ├── mbs        Midland, Bay City, Saginaw
 │   │   ├── thumb      (not settled)
 │   │   └── midstate   (not settled)
 │   ├── mi-east
@@ -303,7 +304,7 @@ midwest
 └── in                 Indiana (example only)
 ```
 
-**Carry only your own regions, not the whole tree.** `grr`, `azo` and `det` are the local regions settled so far. `thumb` and `midstate` are named but not settled, and entries marked *example only* show where other local regions and neighboring states would slot in; don't carry them. If your area uses or wants a local region, agree on it with operators nearby and propose it through the [RFC](https://github.com/MichMesh/MC-Regional-Infrastructure-Planning).
+**Carry only your own regions, not the whole tree.** `grr`, `azo`, `det` and `mbs` are the local regions settled so far. `thumb` and `midstate` are named but not settled, and entries marked *example only* show where other local regions and neighboring states would slot in; don't carry them. If your area uses or wants a local region, agree on it with operators nearby and propose it through the [RFC](https://github.com/MichMesh/MC-Regional-Infrastructure-Planning).
 
 **Naming rules.** Short, lowercase letters, digits and hyphens, with no `#`. Spelling must match exactly on every repeater, because a different spelling is a different region.
 
