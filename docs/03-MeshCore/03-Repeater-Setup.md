@@ -44,8 +44,8 @@ get radio
 
 # 2. Identity and security
 set name <YourRepeaterName>
-set lat <42.7336>
-set lon <-84.5555>
+set lat <your_latitude>
+set lon <your_longitude>
 set owner.info <your_contact_details>|michmesh.com/mcr
 password <your_admin_password>
 
@@ -116,12 +116,12 @@ set tx <power>
 
 ### 3. Set Name and Location {#step-3-name}
 
-Set the name the rest of the mesh will see, and the repeater's coordinates. Location isn't required, but it's what lets everyone see where coverage already exists and where the gaps are. Coordinates are decimal degrees, not degrees/minutes/seconds.
+Set the name the rest of the mesh will see, and the repeater's coordinates. Location isn't required, but it's what lets everyone see where coverage already exists and where the gaps are. Coordinates are decimal degrees, not degrees/minutes/seconds, with longitude negative in Michigan: for example `42.7336` and `-84.5555`.
 
 ```bash path=null start=null
 set name <YourRepeaterName>
-set lat <42.7336>
-set lon <-84.5555>
+set lat <your_latitude>
+set lon <your_longitude>
 ```
 
 ### 4. Set Owner Info {#step-4-owner}
