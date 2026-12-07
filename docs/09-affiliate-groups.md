@@ -10,4 +10,5 @@ We are made up of multiple regional meshes, here are a few:
 - [Eastside Mesh](https://eastsidemesh.com/)
 - [Thumb Mesh](https://thumbmesh.com/)
 - [Northern Michigan Mesh](https://northernmichmesh.org/)
+- [MBSmesh](https://mbsmesh.com/)
 - [DetroitMesh](https://detroitmesh.com/) - Seems to be abandoned?
