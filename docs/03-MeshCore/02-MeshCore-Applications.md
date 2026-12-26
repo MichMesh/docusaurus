@@ -45,6 +45,9 @@ As of August 2026, the following 'zones' have been onboarded and have activity:
 ### MapMe
 [MapMe](https://mapme.sh) is another mesh-mapping tool that visualizes where your MeshCore network actually works. Connect your device via Bluetooth, enable mapping, and as you move around it automatically logs which hexes have coverage based on packets you receive.
 
+### MeshSonar
+[MeshSonar](https://meshsonar.com) maps where MeshCore reaches. Pair a companion radio with the free app (iPhone, Android) and drive; each ping shows which repeaters answered. Your region's map is on [meshsonar.com/regions](https://meshsonar.com/regions). Observers can report over MQTT: [meshsonar.com/observers/join](https://meshsonar.com/observers/join).
+
 ## Network Analysis {#network-analysis}
 
 ### MeshCore Analyzer
